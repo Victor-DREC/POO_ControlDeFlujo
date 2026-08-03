@@ -8,6 +8,7 @@ public class TestEstudiante {
 
 		Estudiante e = new Estudiante("Alexander");
 		
+		System.out.println(e.getNombre());
 		e.calificar(8);
 		e.calificar(7);
 		e.calificar(10);
